@@ -1,0 +1,4 @@
+Stratum,Target_Coverage,Empirical_Coverage_Mean,Empirical_Coverage_Std,Interval_Width_Mean_ft,Interval_Width_Std_ft
+GR_Present,0.9,0.8998,0.0085,41.8578,0.2849
+GR_Dropout,0.9,0.9006,0.0339,40.4891,1.2347
+Overall,0.9,0.8998,0.0142,41.4359,0.5198

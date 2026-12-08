@@ -1,0 +1,6 @@
+Model,Zone_Accuracy,Zone_Weighted_F1,Zone_Macro_F1
+Constant Hold Baseline,0.9574,0.9563,0.3375
+Physics Bank (Posterior Mean),0.9577,0.9593,0.3357
+Physics-Gated FT-Transformer,0.9709,0.9685,0.3602
+XGBoost v6 (Const-Anchored),0.9718,0.9699,0.3579
+Nested Hybrid Ensemble,0.9722,0.9696,0.3757

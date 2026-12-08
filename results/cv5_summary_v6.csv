@@ -1,0 +1,6 @@
+Model,Pooled_MAE_ft,Pooled_RMSE_ft,Fold_RMSE_Mean,Fold_RMSE_Std,GR_Present_RMSE,GR_Dropout_RMSE
+Constant Hold Baseline,11.1965,15.9099,15.8862,0.8714,15.8467,16.045
+Physics Bank (Posterior Mean),11.7235,19.0043,18.9578,1.3306,18.9173,19.19
+Physics-Gated FT-Transformer,9.1532,13.3795,13.3652,0.6193,13.4423,13.2433
+XGBoost v6 (Const-Anchored),9.3817,13.3972,13.375,0.7768,13.4624,13.2558
+Nested Hybrid Ensemble,9.0527,13.1146,13.0988,0.6479,13.1799,12.9731
